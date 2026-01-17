@@ -1,0 +1,11 @@
+build/
+build
+**/CMakeCache.txt
+.git
+.gitignore
+*.swp
+__pycache__/
+*.pyc
+*.o
+*.exe
+/.vscode
